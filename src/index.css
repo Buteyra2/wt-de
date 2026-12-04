@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #F8F6F2;
+    --primary-lavender: #EAE5F5;
+    --soft-pink: #F4E4E8;
+    --muted-sage: #E5EDE5;
+    --pastel-blue: #E5ECF5;
+  }
+
+  * {
+    border-color: #EFECE6;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #F8F6F2;
+    color: #2C2738;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #DDD5ED;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #C7BCE0;
+  }
+}
+
+/* ADHD-friendly smooth transitions & subtle breathing animations */
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.03);
+    opacity: 1;
+  }
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.animate-soft-pulse {
+  animation: softPulse 4s ease-in-out infinite;
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+/* Glassmorphism with pastel tint */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(234, 229, 245, 0.6);
+}
+
+.glass-lavender {
+  background: rgba(234, 229, 245, 0.7);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(221, 213, 237, 0.8);
+}

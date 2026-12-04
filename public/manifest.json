@@ -1,0 +1,26 @@
+{
+  "name": "Mindora - Sakin ve Düzenli Yaşam Rehberin",
+  "short_name": "Mindora",
+  "description": "ADHD dostu, sakin, görsel ve nazik günlük planlayıcı, odak ve rutin rehberi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F6F2",
+  "theme_color": "#F8F6F2",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "100x100",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["productivity", "health", "lifestyle"]
+}
+

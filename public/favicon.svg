@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="mindoraGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EAE5F5" />
+      <stop offset="50%" stop-color="#F4E4E8" />
+      <stop offset="100%" stop-color="#E5EDE5" />
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+  <rect width="100" height="100" rx="28" fill="#F8F6F2"/>
+  <circle cx="50" cy="50" r="38" fill="url(#mindoraGrad)" opacity="0.9"/>
+  <!-- Calming Zen Petals / Mindful Bloom -->
+  <path d="M50 25 C42 36 36 46 36 56 C36 65 42 71 50 71 C58 71 64 65 64 56 C64 46 58 36 50 25 Z" fill="#69578E" opacity="0.85"/>
+  <path d="M34 50 C28 42 22 52 28 62 C34 70 42 68 46 64 C40 60 36 55 34 50 Z" fill="#8FA88F" opacity="0.75"/>
+  <path d="M66 50 C72 42 78 52 72 62 C66 70 58 68 54 64 C60 60 64 55 66 50 Z" fill="#C78B9C" opacity="0.75"/>
+  <circle cx="50" cy="53" r="4.5" fill="#FAF8F5" />
+</svg>
